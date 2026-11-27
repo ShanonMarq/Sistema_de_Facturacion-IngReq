@@ -12,3 +12,6 @@ Documentación de Proyecto --- Ingeniería de Requerimientos -- 3NM32
 * [Documento de Confluence 1 (ID 23331068)](https://requerimientosexe.atlassian.net/wiki/pages/resumedraft.action?draftId=23331068&draftShareId=db51b186-03f9-49de-8314-67fc4688487f) — Especificaciones y notas.
 * [Documento de Confluence 2 (ID 23494665)](https://requerimientosexe.atlassian.net/wiki/pages/resumedraft.action?draftId=23494665&draftShareId=b9c73154-c0a0-4a3a-902b-ee72e70c9cda) — Especificaciones y notas.
 * [Documento de Confluence 3 (ID 23298068)](https://requerimientosexe.atlassian.net/wiki/pages/resumedraft.action?draftId=23298068&draftShareId=c904f61a-c216-4a86-b68c-5bcde969c7a6) — Especificaciones y notas.
+
+## Documentos descargables
+* [Documento del Sistema de Facturación CFDI (Word)](./Documento_SISTEMA_DE_FACTURACION_CFDI.docx) — Documento de especificaciones en formato `.docx`.
